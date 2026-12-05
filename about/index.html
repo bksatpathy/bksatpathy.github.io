@@ -46,6 +46,14 @@ p{color:rgba(26,22,20,0.55);}
 .tl-item{position:relative;padding-bottom:3.5rem;}
 .tl-dot{position:absolute;left:-2.15rem;top:5px;width:11px;height:11px;border-radius:50%;background:#B8921E;border:2px solid #FAF8F4;box-shadow:0 0 0 3px rgba(184,146,30,0.25);}
 @media(max-width:960px){section{padding:4.5rem 1.5rem;}h1{font-size:42px;}h2{font-size:28px;}}
+
+@media(max-width:768px){
+  div[style*="grid-template-columns:repeat(5,1fr)"]{grid-template-columns:1fr 1fr !important;}
+  div[style*="position:absolute;top:28px"]{display:none !important;}
+}
+@media(max-width:420px){
+  div[style*="grid-template-columns:repeat(5,1fr)"]{grid-template-columns:1fr !important;}
+}
 </style>
 <style>
 @media(max-width:960px){
@@ -164,6 +172,60 @@ p{color:rgba(26,22,20,0.55);}
           </div>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- Career Timeline -->
+<section style="background:#E8E3DB;">
+  <div class="wrap">
+    <div class="ey">19-Year Career Arc</div>
+    <h2 style="margin-bottom:.75rem;">From SAP Coordinator to <em>Enterprise CPO</em></h2>
+    <p style="font-size:15px;color:rgba(26,22,20,0.55);max-width:620px;line-height:1.8;margin-bottom:3.5rem;">A progression built on consistently expanding scope — from IT procurement at a global tech firm to governing multi-billion portfolios and advising boards on procurement strategy.</p>
+    <div style="position:relative;">
+      <!-- Timeline line -->
+      <div style="position:absolute;top:28px;left:0;right:0;height:2px;background:linear-gradient(90deg,#B8921E,#7C3D8A,#B8921E);opacity:0.25;"></div>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem;position:relative;">
+        <!-- HCL -->
+        <div style="text-align:center;">
+          <div style="width:14px;height:14px;background:#B8921E;border:3px solid #E8E3DB;border-radius:50%;margin:0 auto 1.25rem;box-shadow:0 0 0 3px rgba(184,146,30,0.3);"></div>
+          <div style="font-family:'Space Mono',monospace;font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#B8921E;margin-bottom:.4rem;">2004–2010</div>
+          <div style="font-size:14px;font-weight:600;color:#1A1614;margin-bottom:.3rem;">HCL Technologies</div>
+          <div style="font-size:11.5px;color:rgba(26,22,20,0.5);line-height:1.6;">IT &amp; Indirect Procurement<br>Sourcing foundation</div>
+        </div>
+        <!-- MTS -->
+        <div style="text-align:center;">
+          <div style="width:14px;height:14px;background:#B8921E;border:3px solid #E8E3DB;border-radius:50%;margin:0 auto 1.25rem;box-shadow:0 0 0 3px rgba(184,146,30,0.3);"></div>
+          <div style="font-family:'Space Mono',monospace;font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#B8921E;margin-bottom:.4rem;">2010–2013</div>
+          <div style="font-size:14px;font-weight:600;color:#1A1614;margin-bottom:.3rem;">MTS Sistema Shyam</div>
+          <div style="font-size:11.5px;color:rgba(26,22,20,0.5);line-height:1.6;">Telecom Procurement<br>₹14Bn+ spend governed</div>
+        </div>
+        <!-- Dish TV -->
+        <div style="text-align:center;">
+          <div style="width:14px;height:14px;background:#9B6E1A;border:3px solid #E8E3DB;border-radius:50%;margin:0 auto 1.25rem;box-shadow:0 0 0 3px rgba(155,110,26,0.3);"></div>
+          <div style="font-family:'Space Mono',monospace;font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9B6E1A;margin-bottom:.4rem;">2013–2022</div>
+          <div style="font-size:14px;font-weight:600;color:#1A1614;margin-bottom:.3rem;">Dish TV / D2H</div>
+          <div style="font-size:11.5px;color:rgba(26,22,20,0.5);line-height:1.6;">Strategic Procurement<br>P2P &amp; SAP Ariba lead</div>
+        </div>
+        <!-- Xiaomi -->
+        <div style="text-align:center;">
+          <div style="width:16px;height:16px;background:#7C3D8A;border:3px solid #E8E3DB;border-radius:50%;margin:0 auto 1.25rem;box-shadow:0 0 0 4px rgba(124,61,138,0.25);"></div>
+          <div style="font-family:'Space Mono',monospace;font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7C3D8A;margin-bottom:.4rem;">Jan 2023–Present</div>
+          <div style="font-size:14px;font-weight:600;color:#1A1614;margin-bottom:.3rem;">Xiaomi India</div>
+          <div style="font-size:11.5px;color:rgba(26,22,20,0.5);line-height:1.6;">Sr. Manager, Retail Procurement &amp; Commercial<br>Multi-billion portfolio</div>
+        </div>
+        <!-- Next -->
+        <div style="text-align:center;opacity:0.6;">
+          <div style="width:14px;height:14px;background:transparent;border:2px dashed #B8921E;border-radius:50%;margin:0 auto 1.25rem;"></div>
+          <div style="font-family:'Space Mono',monospace;font-size:8.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#B8921E;margin-bottom:.4rem;">Next</div>
+          <div style="font-size:14px;font-weight:600;color:#1A1614;margin-bottom:.3rem;">CPO / VP Role</div>
+          <div style="font-size:11.5px;color:rgba(26,22,20,0.5);line-height:1.6;">India Metro · UAE<br>Singapore · UK · Open</div>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:3.5rem;display:flex;gap:10px;flex-wrap:wrap;">
+      <a href="../experience/" class="btn-p">Full Experience &#x2192;</a>
+      <a href="../contact/" class="btn-s">Open to Opportunities</a>
     </div>
   </div>
 </section>
