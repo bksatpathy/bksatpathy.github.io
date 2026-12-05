@@ -172,7 +172,7 @@ img{display:block;max-width:100%;}
 .badge-l{
   font-family:'Space Mono',monospace;
   font-size:9px;letter-spacing:.14em;text-transform:uppercase;
-  color:rgba(242,238,234,0.45);margin-top:4px;
+  color:rgba(26,22,20,0.55);margin-top:4px;
 }
 .avail-badge{
   position:absolute;top:2.5rem;right:2.5rem;z-index:3;
@@ -324,7 +324,7 @@ select{width:100%;background:#FAF8F4;border:1px solid rgba(184,146,30,0.2);color
 .msg-in{background:rgba(184,146,30,0.06);border:1px solid rgba(184,146,30,0.12);color:rgba(26,22,20,0.65);max-width:90%;}
 .msg-out{background:rgba(124,61,138,0.08);border:1px solid rgba(124,61,138,0.2);color:#7C3D8A;max-width:90%;align-self:flex-end;text-align:right;}
 .chat-sugs{padding:.4rem .8rem .8rem;display:flex;flex-direction:column;gap:.35rem;}
-.chat-sug{background:rgba(184,146,30,0.04);border:1px solid rgba(184,146,30,0.1);color:rgba(242,238,234,0.45);font-size:12px;padding:.45rem .75rem;text-align:left;cursor:pointer;transition:all .2s;}
+.chat-sug{background:rgba(184,146,30,0.04);border:1px solid rgba(184,146,30,0.1);color:rgba(26,22,20,0.55);font-size:12px;padding:.45rem .75rem;text-align:left;cursor:pointer;transition:all .2s;}
 .chat-sug:hover{border-color:rgba(184,146,30,0.3);color:#B8921E;}
 .chat-inp-row{display:flex;border-top:1px solid rgba(184,146,30,0.1);}
 .chat-inp{flex:1;background:transparent;border:none;padding:.75rem 1rem;font-size:13px;color:#1A1614;font-family:'Inter',sans-serif;outline:none;}
@@ -372,7 +372,7 @@ select{width:100%;background:#FAF8F4;border:1px solid rgba(184,146,30,0.2);color
 #ck a{color:#B8921E;}
 .ck-acc,.ck-dec{font-family:'Inter',sans-serif;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:8px 20px;cursor:pointer;border:none;}
 .ck-acc{background:linear-gradient(135deg,#B8921E,#d4b76a);color:#FAF8F4;}
-.ck-dec{background:transparent;color:rgba(242,238,234,0.45);border:1px solid rgba(184,146,30,0.2);}
+.ck-dec{background:transparent;color:rgba(26,22,20,0.55);border:1px solid rgba(184,146,30,0.2);}
 
 /* ── Footer ── */
 footer{background:#F0EDE7;border-top:1px solid rgba(184,146,30,0.08);}
@@ -403,12 +403,24 @@ footer{background:#F0EDE7;border-top:1px solid rgba(184,146,30,0.08);}
   .ai-strip{padding:.8rem 1.5rem;}
   #scta{padding:.75rem 1.25rem;}
 }
+@media(max-width:768px){
+  section{padding:5rem 1.5rem !important;}
+  .wrap{padding:0 !important;}
+  div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important;}
+  div[style*="grid-template-columns:1fr 1.4fr"]{grid-template-columns:1fr !important;}
+  div[style*="grid-template-columns:1fr 1.2fr"]{grid-template-columns:1fr !important;}
+  div[style*="grid-template-columns:2fr 1fr"]{grid-template-columns:1fr !important;}
+  div[style*="grid-template-columns:2fr 1fr 1fr 1fr"]{grid-template-columns:1fr 1fr !important;}
+}
 @media(max-width:600px){
   .hr{height:80vw;}
-  .ft-g{grid-template-columns:1fr;}
+  .ft-g{grid-template-columns:1fr !important;}
   .chat-box{width:calc(100vw - 3rem);}
-  .h-name{font-size:42px;}
+  .h-name{font-size:40px;}
   .bench-grid{grid-template-columns:1fr 1fr;}
+  div[style*="grid-template-columns:2fr 1fr 1fr 1fr"]{grid-template-columns:1fr !important;}
+  div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important;}
+  div[style*="grid-template-columns:1fr 1.4fr"]{grid-template-columns:1fr !important;}
 }
 </style>
 </head>
@@ -430,7 +442,7 @@ footer{background:#F0EDE7;border-top:1px solid rgba(184,146,30,0.08);}
     <div class="logo-txt"><span class="logo-name">Satpathy</span><span class="logo-role">Operations &amp; Transformation Leader</span></div>
   </a>
   <div class="nl" id="navlinks">
-    <a href="about/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-aa">About</a><a href="experience/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Experience</a><a href="skills/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Skills</a><a href="achievements/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Impact</a><a href="blog/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Blog</a><a href="case-studies/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Cases</a><a href="testimonials/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Testimonials</a><a href="consulting/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Consulting</a><a href="resources/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(242,238,234,0.45);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Resources</a>
+    <a href="about/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-aa">About</a><a href="experience/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Experience</a><a href="skills/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Skills</a><a href="achievements/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Impact</a><a href="blog/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Blog</a><a href="case-studies/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Cases</a><a href="testimonials/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Testimonials</a><a href="consulting/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Consulting</a><a href="resources/" style="font-size:11px;font-weight:500;letter-spacing:.065em;text-transform:uppercase;color:rgba(26,22,20,0.55);padding:.5rem .7rem;position:relative;transition:color .2s;text-decoration:none;" class="nav-a">Resources</a>
   </div>
   <div class="nc">
     <a href="consulting/" class="btn-o">Consulting &#8599;</a>
@@ -461,7 +473,7 @@ footer{background:#F0EDE7;border-top:1px solid rgba(184,146,30,0.08);}
     <div class="h-ey">Procurement Transformation &nbsp;&#183;&nbsp; Advisory &nbsp;&#183;&nbsp; Executive Leadership</div>
     <h1 class="h-name">Barada<br>Kanta <em>(BK)</em><br>Satpathy</h1>
     <p class="h-role">Sourcing &nbsp;&#183;&nbsp; Vendor Management &nbsp;&#183;&nbsp; Retail Execution &nbsp;&#183;&nbsp; Budgeting &nbsp;&#183;&nbsp; Transformation</p>
-    <p class="h-desc">Governing multi-billion portfolios. Digitising P2P ecosystems. Advising CPOs globally on procurement transformation.</p>
+    <p class="h-desc">19 years. Multi-billion spend governed. P2P ecosystems digitised. CPOs advised globally.</p>
     <div class="h-ctas">
       <a href="about/" class="cta-p">Explore My Work</a>
       <a href="consulting/" class="cta-s">Consulting Services</a>
@@ -605,9 +617,9 @@ footer{background:#F0EDE7;border-top:1px solid rgba(184,146,30,0.08);}
           <div class="roi-result">
             <div class="roi-label">Estimated Annual Savings</div>
             <div class="roi-num" id="rn">&#x20B9;20Cr</div>
-            <div id="rr" style="font-size:12px;color:rgba(242,238,234,0.45);margin:.5rem 0;">&#x20B9;20Cr &#x2013; &#x20B9;30Cr range</div>
+            <div id="rr" style="font-size:12px;color:rgba(26,22,20,0.55);margin:.5rem 0;">&#x20B9;20Cr &#x2013; &#x20B9;30Cr range</div>
             <div style="height:1px;background:rgba(184,146,30,0.1);margin:1.25rem 0;"></div>
-            <div id="rp" style="font-size:13px;color:rgba(242,238,234,0.45);">Typical payback: 3&#x2013;6 months</div>
+            <div id="rp" style="font-size:13px;color:rgba(26,22,20,0.55);">Typical payback: 3&#x2013;6 months</div>
             <a href="contact/" class="cta-p" style="margin-top:1.25rem;width:100%;display:flex;align-items:center;justify-content:center;font-size:10px;padding:12px;">Get a Detailed Assessment &#x2192;</a>
           </div>
         </div>
@@ -636,7 +648,7 @@ footer{background:#F0EDE7;border-top:1px solid rgba(184,146,30,0.08);}
           BK brings a rare combination of strategic procurement thinking and commercial execution discipline. His ability to govern complex spend portfolios while driving digital transformation sets him apart as a true enterprise transformation leader.
         </blockquote>
         <div style="font-size:14px;font-weight:600;color:#1A1614;">Senior Finance Leader</div>
-        <div style="font-size:12px;color:rgba(242,238,234,0.45);margin-top:3px;">CFO Office &#183; Consumer Electronics Industry</div>
+        <div style="font-size:12px;color:rgba(26,22,20,0.55);margin-top:3px;">CFO Office &#183; Consumer Electronics Industry</div>
         <div style="display:flex;gap:10px;margin-top:2rem;flex-wrap:wrap;">
           <a href="testimonials/" class="cta-s" style="font-size:10px;padding:11px 22px;">All Testimonials &#x2192;</a>
           <a href="case-studies/" class="cta-s" style="font-size:10px;padding:11px 22px;">Case Studies &#x2192;</a>
@@ -658,6 +670,8 @@ footer{background:#F0EDE7;border-top:1px solid rgba(184,146,30,0.08);}
         <p style="font-size:15px;color:rgba(26,22,20,0.55);line-height:1.88;margin-bottom:1.75rem;max-width:460px;">Barada Academy is an open learning platform for professionals who want to harness Claude, Copilot, Gemini, and ChatGPT &#8212; to work smarter and stay ahead in a rapidly changing world.</p>
         <div style="display:flex;flex-direction:column;gap:.75rem;margin-bottom:2rem;"><div style="display:flex;align-items:center;gap:12px;font-size:14px;color:rgba(26,22,20,0.55);"><div style="width:28px;height:28px;background:rgba(124,61,138,0.12);border:1px solid rgba(124,61,138,0.3);display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;">&#x1F916;</div>AI tools explained simply — no technical background needed</div><div style="display:flex;align-items:center;gap:12px;font-size:14px;color:rgba(26,22,20,0.55);"><div style="width:28px;height:28px;background:rgba(124,61,138,0.12);border:1px solid rgba(124,61,138,0.3);display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;">&#x1F4CA;</div>Practical frameworks for procurement, retail &amp; leadership</div><div style="display:flex;align-items:center;gap:12px;font-size:14px;color:rgba(26,22,20,0.55);"><div style="width:28px;height:28px;background:rgba(124,61,138,0.12);border:1px solid rgba(124,61,138,0.3);display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;">&#x1F393;</div>Structured courses with assessments and certificates</div><div style="display:flex;align-items:center;gap:12px;font-size:14px;color:rgba(26,22,20,0.55);"><div style="width:28px;height:28px;background:rgba(124,61,138,0.12);border:1px solid rgba(124,61,138,0.3);display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;">&#x1F4A1;</div>New courses added regularly — completely free</div></div>
         <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <a href="https://bksatpatthy.substack.com" target="_blank" class="cta-p">Read on Substack</a>
+          <a href="blog/" class="cta-s">Browse Articles</a>
         </div>
       </div>
       <div class="fr">
@@ -687,7 +701,7 @@ footer{background:#F0EDE7;border-top:1px solid rgba(184,146,30,0.08);}
       </div>
       <div class="fr">
         <div style="background:#F0EDE7;border:1px solid rgba(184,146,30,0.08);padding:2.5rem;">
-          <div style="font-family:'Space Mono',monospace;font-size:9px;color:#B8921E;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.5rem;">Available For</div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">CPO / VP Procurement</div><div style="font-size:12px;color:rgba(242,238,234,0.45);margin-top:2px;">Executive leadership · India Metro, UAE, Singapore, UK</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">Head of Procurement / GBS</div><div style="font-size:12px;color:rgba(242,238,234,0.45);margin-top:2px;">Full-time or interim · Immediate availability</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">P2P Transformation Consulting</div><div style="font-size:12px;color:rgba(242,238,234,0.45);margin-top:2px;">Project-based · &#x20B9;6L&#x2013;&#x20B9;12Cr budget range</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">Indirect Procurement Advisory</div><div style="font-size:12px;color:rgba(242,238,234,0.45);margin-top:2px;">Retainer or fixed-scope · Global delivery</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">SAP / Ariba Implementation</div><div style="font-size:12px;color:rgba(242,238,234,0.45);margin-top:2px;">Advisory &amp; oversight · Implementation partner</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">Keynote &amp; Workshop</div><div style="font-size:12px;color:rgba(242,238,234,0.45);margin-top:2px;">Procurement strategy &amp; digital transformation</div></div></div></div>
+          <div style="font-family:'Space Mono',monospace;font-size:9px;color:#B8921E;letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.5rem;">Available For</div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">CPO / VP Procurement</div><div style="font-size:12px;color:rgba(26,22,20,0.55);margin-top:2px;">Executive leadership · India Metro, UAE, Singapore, UK</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">Head of Procurement / GBS</div><div style="font-size:12px;color:rgba(26,22,20,0.55);margin-top:2px;">Full-time or interim · Immediate availability</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">P2P Transformation Consulting</div><div style="font-size:12px;color:rgba(26,22,20,0.55);margin-top:2px;">Project-based · &#x20B9;6L&#x2013;&#x20B9;12Cr budget range</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">Indirect Procurement Advisory</div><div style="font-size:12px;color:rgba(26,22,20,0.55);margin-top:2px;">Retainer or fixed-scope · Global delivery</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">SAP / Ariba Implementation</div><div style="font-size:12px;color:rgba(26,22,20,0.55);margin-top:2px;">Advisory &amp; oversight · Implementation partner</div></div></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.85rem 0;border-bottom:1px solid rgba(184,146,30,0.07);"><span style="color:#B8921E;font-weight:700;font-size:15px;flex-shrink:0;margin-top:1px;">&#x2192;</span><div><div style="font-size:14px;font-weight:500;color:#1A1614;">Keynote &amp; Workshop</div><div style="font-size:12px;color:rgba(26,22,20,0.55);margin-top:2px;">Procurement strategy &amp; digital transformation</div></div></div></div>
       </div>
     </div>
   </div>
