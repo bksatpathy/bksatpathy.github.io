@@ -26,36 +26,36 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap');
 :root{
   /* MIDNIGHT AMBER palette */
-  --night:#060b18;
-  --night2:#0a1124;
-  --night3:#0f1830;
-  --night4:#162040;
-  --night5:#1c2a52;
-  --amber:#f59e0b;
-  --amber2:#fbbf24;
-  --amber3:#fcd34d;
-  --amberbg:rgba(245,158,11,0.10);
-  --amberbr:rgba(245,158,11,0.22);
-  --teal:#14b8a6;
+  --night:#FAF8F4;
+  --night2:#F0EDE7;
+  --night3:#E8E3DB;
+  --night4:#DDD8CF;
+  --night5:#CCC7BE;
+  --amber:#B8921E;
+  --amber2:#C9A030;
+  --amber3:#D4AC40;
+  --amberbg:rgba(184,146,30,0.10);
+  --amberbr:rgba(184,146,30,0.22);
+  --teal:#2D7D6F;
   --teal2:#2dd4bf;
   --teal3:#5eead4;
-  --tealbg:rgba(20,184,166,0.10);
-  --tealbr:rgba(20,184,166,0.22);
-  --violet:#7c3aed;
-  --violet2:#8b5cf6;
+  --tealbg:rgba(45,125,111,0.10);
+  --tealbr:rgba(45,125,111,0.22);
+  --violet:#7C3D8A;
+  --violet2:#9B4DAF;
   --violet3:#a78bfa;
-  --violetbg:rgba(124,58,237,0.10);
-  --violetbr:rgba(124,58,237,0.22);
-  --coral:#f97316;
+  --violetbg:rgba(124,61,138,0.10);
+  --violetbr:rgba(124,61,138,0.22);
+  --coral:#C0541A;
   --coralbg:rgba(249,115,22,0.10);
   --coralbr:rgba(249,115,22,0.22);
-  --ivory:#f8f4ef;
-  --ivory2:rgba(248,244,239,0.06);
-  --ivory3:rgba(248,244,239,0.10);
-  --text:#f8f4ef;
-  --muted:rgba(248,244,239,0.55);
-  --slate:rgba(248,244,239,0.38);
-  --faint:rgba(248,244,239,0.22);
+  --ivory:#1A1614;
+  --ivory2:rgba(26,22,20,0.06);
+  --ivory3:rgba(26,22,20,0.10);
+  --text:#1A1614;
+  --muted:rgba(26,22,20,0.55);
+  --slate:rgba(26,22,20,0.38);
+  --faint:rgba(26,22,20,0.22);
   --nav-h:68px;--sister-h:26px;--max:1160px;
   --ease:cubic-bezier(.4,0,.2,1);
 }
@@ -70,33 +70,33 @@ img{display:block;max-width:100%;}
 ::-webkit-scrollbar-track{background:var(--night2);}
 
 /* ── NAV ── */
-.nav{position:fixed;inset:0 0 auto;z-index:999;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;background:rgba(6,11,24,0.97);backdrop-filter:blur(28px);border-bottom:1px solid rgba(245,158,11,0.10);transition:box-shadow .3s;}
-.nav.scrolled{box-shadow:0 2px 40px rgba(245,158,11,0.08),0 0 0 1px rgba(245,158,11,0.06);}
+.nav{position:fixed;inset:0 0 auto;z-index:999;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;padding:0 2.5rem;background:rgba(250,248,244,0.97);backdrop-filter:blur(28px);border-bottom:1px solid rgba(184,146,30,0.10);transition:box-shadow .3s;}
+.nav.scrolled{box-shadow:0 2px 40px rgba(184,146,30,0.08),0 0 0 1px rgba(184,146,30,0.06);}
 .nav-links{display:flex;}
-.nav-links a{font-size:11px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:rgba(248,244,239,0.4);padding:.45rem .8rem;position:relative;transition:color .2s;}
+.nav-links a{font-size:11px;font-weight:500;letter-spacing:.07em;text-transform:uppercase;color:rgba(26,22,20,0.4);padding:.45rem .8rem;position:relative;transition:color .2s;}
 .nav-links a::after{content:'';position:absolute;bottom:-1px;left:.8rem;right:.8rem;height:1px;background:linear-gradient(90deg,var(--amber),var(--teal));transform:scaleX(0);transform-origin:center;transition:transform .3s var(--ease);}
 .nav-links a:hover{color:var(--text);}
 .nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1);}
 .nav-links a.active{color:var(--amber);}
 .nav-right{display:flex;align-items:center;gap:8px;}
-.nav-consult{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:7px 16px;border:1px solid rgba(245,158,11,0.3);color:var(--amber);transition:all .2s;}
+.nav-consult{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:7px 16px;border:1px solid rgba(184,146,30,0.3);color:var(--amber);transition:all .2s;}
 .nav-consult:hover{background:var(--amberbg);}
 .nav-connect{font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:8px 20px;background:linear-gradient(135deg,var(--amber),var(--amber2));color:var(--night);transition:all .2s;}
-.nav-connect:hover{background:linear-gradient(135deg,var(--amber2),var(--amber3));transform:translateY(-1px);box-shadow:0 4px 20px rgba(245,158,11,0.3);}
+.nav-connect:hover{background:linear-gradient(135deg,var(--amber2),var(--amber3));transform:translateY(-1px);box-shadow:0 4px 20px rgba(184,146,30,0.3);}
 .hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:8px;}
-.hamburger span{display:block;width:22px;height:1px;background:rgba(248,244,239,0.5);}
-.mob-nav{display:none;position:fixed;top:calc(var(--nav-h) + var(--sister-h));inset-inline:0;background:var(--night2);border-bottom:1px solid rgba(245,158,11,0.1);padding:1rem 2rem 2rem;flex-direction:column;z-index:998;box-shadow:0 8px 40px rgba(0,0,0,0.8);}
-.mob-nav a{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(248,244,239,0.4);padding:.9rem 0;border-bottom:1px solid rgba(245,158,11,0.06);}
+.hamburger span{display:block;width:22px;height:1px;background:rgba(26,22,20,0.5);}
+.mob-nav{display:none;position:fixed;top:calc(var(--nav-h) + var(--sister-h));inset-inline:0;background:var(--night2);border-bottom:1px solid rgba(184,146,30,0.1);padding:1rem 2rem 2rem;flex-direction:column;z-index:998;box-shadow:0 8px 40px rgba(0,0,0,0.8);}
+.mob-nav a{font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:rgba(26,22,20,0.4);padding:.9rem 0;border-bottom:1px solid rgba(184,146,30,0.06);}
 .mob-nav a:hover,.mob-nav a.active{color:var(--amber);}
 .mob-nav.open{display:flex;}
 @media(max-width:960px){.nav{padding:0 1.5rem;}.nav-links,.nav-right{display:none;}.hamburger{display:flex;}}
 
 /* ── SISTER BAR ── */
-.sister-bar{position:fixed;top:var(--nav-h);left:0;right:0;z-index:997;height:var(--sister-h);background:rgba(3,6,14,0.98);border-bottom:1px solid rgba(245,158,11,0.08);backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:flex-end;padding:0 2.5rem;}
-.sister-bar .sbl{font-family:'Space Mono',monospace;font-size:9px;color:rgba(245,158,11,0.35);letter-spacing:.14em;text-transform:uppercase;margin-right:1.25rem;white-space:nowrap;}
-.sister-bar a{font-size:11.5px;font-weight:500;color:rgba(248,244,239,0.4);padding:0 1rem;height:var(--sister-h);display:flex;align-items:center;border-left:1px solid rgba(245,158,11,0.08);transition:all .2s;}
-.sister-bar a:hover{color:var(--amber);background:rgba(245,158,11,0.04);}
-.sister-bar a:last-child{border-right:1px solid rgba(245,158,11,0.08);}
+.sister-bar{position:fixed;top:var(--nav-h);left:0;right:0;z-index:997;height:var(--sister-h);background:rgba(3,6,14,0.98);border-bottom:1px solid rgba(184,146,30,0.08);backdrop-filter:blur(16px);display:flex;align-items:center;justify-content:flex-end;padding:0 2.5rem;}
+.sister-bar .sbl{font-family:'Space Mono',monospace;font-size:9px;color:rgba(184,146,30,0.35);letter-spacing:.14em;text-transform:uppercase;margin-right:1.25rem;white-space:nowrap;}
+.sister-bar a{font-size:11.5px;font-weight:500;color:rgba(26,22,20,0.4);padding:0 1rem;height:var(--sister-h);display:flex;align-items:center;border-left:1px solid rgba(184,146,30,0.08);transition:all .2s;}
+.sister-bar a:hover{color:var(--amber);background:rgba(184,146,30,0.04);}
+.sister-bar a:last-child{border-right:1px solid rgba(184,146,30,0.08);}
 @media(max-width:960px){.sister-bar{padding:0 1rem;}.sister-bar .sbl{display:none;}.sister-bar a{font-size:11px;padding:0 .65rem;}}
 
 /* ── LAYOUT ── */
@@ -118,14 +118,14 @@ p{color:rgba(26,22,20,0.55);}
 /* ── BUTTONS ── */
 .btn{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:13px 28px;transition:all .25s var(--ease);cursor:pointer;border:none;font-family:'Inter',sans-serif;}
 .btn-amber{background:linear-gradient(135deg,var(--amber),var(--amber2));color:var(--night);}
-.btn-amber:hover{background:linear-gradient(135deg,var(--amber2),var(--amber3));transform:translateY(-2px);box-shadow:0 8px 28px rgba(245,158,11,0.3);}
+.btn-amber:hover{background:linear-gradient(135deg,var(--amber2),var(--amber3));transform:translateY(-2px);box-shadow:0 8px 28px rgba(184,146,30,0.3);}
 .btn-teal{background:linear-gradient(135deg,var(--teal),var(--teal2));color:var(--night);}
-.btn-teal:hover{background:linear-gradient(135deg,var(--teal2),var(--teal3));transform:translateY(-2px);box-shadow:0 8px 28px rgba(20,184,166,0.3);}
+.btn-teal:hover{background:linear-gradient(135deg,var(--teal2),var(--teal3));transform:translateY(-2px);box-shadow:0 8px 28px rgba(45,125,111,0.3);}
 .btn-ghost{background:transparent;color:var(--amber);border:1px solid var(--amberbr);}
-.btn-ghost:hover{background:var(--amberbg);border-color:rgba(245,158,11,0.4);}
+.btn-ghost:hover{background:var(--amberbg);border-color:rgba(184,146,30,0.4);}
 .btn-ghost-teal{background:transparent;color:var(--teal);border:1px solid var(--tealbr);}
 .btn-ghost-teal:hover{background:var(--tealbg);}
-.btn-dark{background:var(--night3);color:var(--text);border:1px solid rgba(248,244,239,0.1);}
+.btn-dark{background:var(--night3);color:var(--text);border:1px solid rgba(26,22,20,0.1);}
 .btn-dark:hover{background:var(--night4);transform:translateY(-1px);}
 
 /* ── TAGS ── */
@@ -137,13 +137,13 @@ p{color:rgba(26,22,20,0.55);}
 .tag-n{background:var(--ivory2);color:rgba(26,22,20,0.55);border:1px solid var(--ivory3);}
 
 /* ── CARDS ── */
-.card{background:var(--night2);border:1px solid rgba(245,158,11,0.08);padding:2rem;transition:all .3s var(--ease);}
-.card:hover{border-color:rgba(245,158,11,0.2);box-shadow:0 8px 32px rgba(0,0,0,0.4),0 0 0 1px rgba(245,158,11,0.08);}
+.card{background:var(--night2);border:1px solid rgba(184,146,30,0.08);padding:2rem;transition:all .3s var(--ease);}
+.card:hover{border-color:rgba(184,146,30,0.2);box-shadow:0 8px 32px rgba(0,0,0,0.4),0 0 0 1px rgba(184,146,30,0.08);}
 
 /* ── PAGE HERO ── */
 .phero{background:var(--night);padding:6rem 2.5rem 5rem;position:relative;overflow:hidden;}
-.phero::before{content:'';position:absolute;top:-30%;right:-8%;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(245,158,11,0.06) 0%,transparent 70%);pointer-events:none;}
-.phero::after{content:'';position:absolute;bottom:-20%;left:-5%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(20,184,166,0.05) 0%,transparent 70%);pointer-events:none;}
+.phero::before{content:'';position:absolute;top:-30%;right:-8%;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(184,146,30,0.06) 0%,transparent 70%);pointer-events:none;}
+.phero::after{content:'';position:absolute;bottom:-20%;left:-5%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(45,125,111,0.05) 0%,transparent 70%);pointer-events:none;}
 .phero-ey{font-family:'Space Mono',monospace;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:1rem;display:flex;align-items:center;gap:8px;}
 .phero-ey::before{content:'';width:20px;height:1px;background:var(--amber);}
 .phero h1{font-size:clamp(30px,5vw,58px);}
@@ -174,53 +174,53 @@ p{color:rgba(26,22,20,0.55);}
 /* ── FORMS ── */
 .fg{display:flex;flex-direction:column;gap:6px;margin-bottom:1rem;}
 .fg label{font-size:10.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--slate);}
-.fg input,.fg textarea,.fg select{font-family:'Inter',sans-serif;font-size:14px;color:var(--text);background:var(--night2);border:1px solid rgba(245,158,11,0.15);padding:11px 14px;outline:none;transition:border-color .2s;-webkit-appearance:none;width:100%;}
+.fg input,.fg textarea,.fg select{font-family:'Inter',sans-serif;font-size:14px;color:var(--text);background:var(--night2);border:1px solid rgba(184,146,30,0.15);padding:11px 14px;outline:none;transition:border-color .2s;-webkit-appearance:none;width:100%;}
 .fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--amber);}
 .fg input::placeholder,.fg textarea::placeholder{color:var(--faint);}
 .fg textarea{resize:vertical;min-height:120px;}
 .fg select option{background:var(--night2);}
-.fok{font-size:13px;padding:10px 14px;background:rgba(20,184,166,0.1);color:var(--teal2);border:1px solid var(--tealbr);margin-bottom:1rem;display:none;}
+.fok{font-size:13px;padding:10px 14px;background:rgba(45,125,111,0.1);color:var(--teal2);border:1px solid var(--tealbr);margin-bottom:1rem;display:none;}
 .ferr{font-size:13px;padding:10px 14px;background:rgba(239,68,68,0.1);color:#fca5a5;border:1px solid rgba(239,68,68,0.3);margin-bottom:1rem;display:none;}
 
 /* ── AI STRIP ── */
-.ai-strip{background:var(--night2);border-top:1px solid rgba(245,158,11,0.08);border-bottom:1px solid rgba(245,158,11,0.08);}
+.ai-strip{background:var(--night2);border-top:1px solid rgba(184,146,30,0.08);border-bottom:1px solid rgba(184,146,30,0.08);}
 .ai-inner{max-width:var(--max);margin:0 auto;display:flex;align-items:center;gap:2rem;padding:1.1rem 2.5rem;flex-wrap:wrap;}
 .ai-lbl{font-family:'Space Mono',monospace;font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--amber);white-space:nowrap;}
 .ai-tools{display:flex;gap:.6rem;flex-wrap:wrap;}
-.ai-tool{font-size:11px;font-weight:500;padding:4px 12px;border:1px solid rgba(245,158,11,0.15);color:rgba(248,244,239,0.4);border-radius:20px;}
+.ai-tool{font-size:11px;font-weight:500;padding:4px 12px;border:1px solid rgba(184,146,30,0.15);color:rgba(26,22,20,0.4);border-radius:20px;}
 
 /* ── CHATBOT ── */
 .chat-widget{position:fixed;bottom:2rem;right:2rem;z-index:500;}
 .chat-btn{width:54px;height:54px;background:var(--night2);border:2px solid var(--amber);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden;animation:chpulse 3s infinite;}
-@keyframes chpulse{0%,100%{box-shadow:0 4px 20px rgba(245,158,11,0.2),0 0 0 0 rgba(245,158,11,0.25);}50%{box-shadow:0 6px 28px rgba(245,158,11,0.35),0 0 0 10px rgba(245,158,11,0);}}
+@keyframes chpulse{0%,100%{box-shadow:0 4px 20px rgba(184,146,30,0.2),0 0 0 0 rgba(184,146,30,0.25);}50%{box-shadow:0 6px 28px rgba(184,146,30,0.35),0 0 0 10px rgba(184,146,30,0);}}
 .chat-btn:hover{transform:scale(1.08);}
-.chat-box{display:none;position:absolute;bottom:66px;right:0;width:340px;background:var(--night2);border:1px solid rgba(245,158,11,0.2);box-shadow:0 20px 60px rgba(0,0,0,0.8),0 0 0 1px rgba(245,158,11,0.05);}
+.chat-box{display:none;position:absolute;bottom:66px;right:0;width:340px;background:var(--night2);border:1px solid rgba(184,146,30,0.2);box-shadow:0 20px 60px rgba(0,0,0,0.8),0 0 0 1px rgba(184,146,30,0.05);}
 .chat-box.open{display:flex;flex-direction:column;}
-.chat-head{background:linear-gradient(135deg,var(--night3),var(--night2));border-bottom:1px solid rgba(245,158,11,0.15);padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:center;}
+.chat-head{background:linear-gradient(135deg,var(--night3),var(--night2));border-bottom:1px solid rgba(184,146,30,0.15);padding:1rem 1.25rem;display:flex;justify-content:space-between;align-items:center;}
 .chat-head-title{font-family:'Cormorant Garamond',serif;font-size:16px;font-weight:400;color:var(--text);}
 .chat-head-sub{font-size:10px;color:var(--amber);letter-spacing:.1em;text-transform:uppercase;}
-.chat-close{background:transparent;border:none;color:rgba(248,244,239,0.4);font-size:18px;cursor:pointer;}
+.chat-close{background:transparent;border:none;color:rgba(26,22,20,0.4);font-size:18px;cursor:pointer;}
 .chat-msgs{padding:1rem;display:flex;flex-direction:column;gap:.75rem;max-height:260px;overflow-y:auto;}
 .chat-msg{font-size:13px;line-height:1.6;}
-.msg-bot{background:rgba(245,158,11,0.05);border:1px solid rgba(245,158,11,0.1);padding:.65rem .9rem;max-width:90%;color:rgba(248,244,239,0.75);}
-.msg-user{background:rgba(20,184,166,0.08);border:1px solid var(--tealbr);padding:.65rem .9rem;align-self:flex-end;max-width:90%;text-align:right;color:var(--teal2);}
+.msg-bot{background:rgba(184,146,30,0.05);border:1px solid rgba(184,146,30,0.1);padding:.65rem .9rem;max-width:90%;color:rgba(26,22,20,0.75);}
+.msg-user{background:rgba(45,125,111,0.08);border:1px solid var(--tealbr);padding:.65rem .9rem;align-self:flex-end;max-width:90%;text-align:right;color:var(--teal2);}
 .chat-sugs{padding:.5rem 1rem 1rem;display:flex;flex-direction:column;gap:.4rem;}
-.chat-sug{background:rgba(245,158,11,0.04);border:1px solid rgba(245,158,11,0.1);padding:.5rem .75rem;font-size:12px;color:rgba(248,244,239,0.45);cursor:pointer;text-align:left;transition:all .2s;}
+.chat-sug{background:rgba(184,146,30,0.04);border:1px solid rgba(184,146,30,0.1);padding:.5rem .75rem;font-size:12px;color:rgba(26,22,20,0.45);cursor:pointer;text-align:left;transition:all .2s;}
 .chat-sug:hover{border-color:var(--amberbr);color:var(--amber);}
-.chat-inp-row{display:flex;border-top:1px solid rgba(245,158,11,0.12);}
+.chat-inp-row{display:flex;border-top:1px solid rgba(184,146,30,0.12);}
 .chat-inp{flex:1;background:transparent;border:none;padding:.75rem 1rem;font-size:13px;color:var(--text);outline:none;font-family:'Inter',sans-serif;}
 .chat-inp::placeholder{color:var(--faint);}
 .chat-send{background:var(--amber);border:none;padding:.75rem 1rem;color:var(--night);font-size:13px;cursor:pointer;font-weight:700;}
 
 /* ── FOOTER ── */
-footer{background:var(--night2);border-top:1px solid rgba(245,158,11,0.08);}
-.ft-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding:5rem 2.5rem;max-width:var(--max);margin:0 auto;border-bottom:1px solid rgba(245,158,11,0.06);}
+footer{background:var(--night2);border-top:1px solid rgba(184,146,30,0.08);}
+.ft-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding:5rem 2.5rem;max-width:var(--max);margin:0 auto;border-bottom:1px solid rgba(184,146,30,0.06);}
 .ft-desc{font-size:13px;color:var(--faint);margin-top:.9rem;line-height:1.8;max-width:270px;}
 .ft-col h5{font-family:'Space Mono',monospace;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);margin-bottom:1.25rem;}
 .ft-col a{display:block;font-size:13px;color:var(--faint);padding:4px 0;transition:color .2s;}
 .ft-col a:hover{color:var(--amber);}
-.ft-bottom{padding:1.5rem 2.5rem;display:flex;justify-content:space-between;align-items:center;max-width:var(--max);margin:0 auto;font-size:12px;color:rgba(248,244,239,0.18);}
-.ft-bottom a{color:rgba(248,244,239,0.18);transition:color .2s;}
+.ft-bottom{padding:1.5rem 2.5rem;display:flex;justify-content:space-between;align-items:center;max-width:var(--max);margin:0 auto;font-size:12px;color:rgba(26,22,20,0.18);}
+.ft-bottom a{color:rgba(26,22,20,0.18);transition:color .2s;}
 .ft-bottom a:hover{color:var(--amber);}
 
 /* ── RESPONSIVE ── */
@@ -299,15 +299,15 @@ footer{background:var(--night2);border-top:1px solid rgba(245,158,11,0.08);}
   </div>
 </div></div>
 
-<div style="background:var(--night3);"><div style="max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);"><div style="text-align:center;padding:2rem 1.5rem;border-right:1px solid rgba(245,158,11,0.06);" class="rev"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);color:var(--amber);font-weight:300;line-height:1;">4</div><div style="font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-top:6px;">Detailed Case Studies</div></div><div style="text-align:center;padding:2rem 1.5rem;border-right:1px solid rgba(245,158,11,0.06);" class="rev"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);color:var(--amber);font-weight:300;line-height:1;">₹1,400Cr+</div><div style="font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-top:6px;">Combined Savings</div></div><div style="text-align:center;padding:2rem 1.5rem;border-right:1px solid rgba(245,158,11,0.06);" class="rev"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);color:var(--amber);font-weight:300;line-height:1;">30%</div><div style="font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-top:6px;">Avg P2P Improvement</div></div><div style="text-align:center;padding:2rem 1.5rem;border-right:1px solid rgba(245,158,11,0.06);" class="rev"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);color:var(--amber);font-weight:300;line-height:1;">2</div><div style="font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-top:6px;">Industry-first Benchmarks</div></div></div></div>
+<div style="background:var(--night3);"><div style="max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);"><div style="text-align:center;padding:2rem 1.5rem;border-right:1px solid rgba(184,146,30,0.06);" class="rev"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);color:var(--amber);font-weight:300;line-height:1;">4</div><div style="font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-top:6px;">Detailed Case Studies</div></div><div style="text-align:center;padding:2rem 1.5rem;border-right:1px solid rgba(184,146,30,0.06);" class="rev"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);color:var(--amber);font-weight:300;line-height:1;">₹1,400Cr+</div><div style="font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-top:6px;">Combined Savings</div></div><div style="text-align:center;padding:2rem 1.5rem;border-right:1px solid rgba(184,146,30,0.06);" class="rev"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);color:var(--amber);font-weight:300;line-height:1;">30%</div><div style="font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-top:6px;">Avg P2P Improvement</div></div><div style="text-align:center;padding:2rem 1.5rem;border-right:1px solid rgba(184,146,30,0.06);" class="rev"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,48px);color:var(--amber);font-weight:300;line-height:1;">2</div><div style="font-size:10.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-top:6px;">Industry-first Benchmarks</div></div></div></div>
 
 <section><div class="wrap" style="max-width:1160px;margin:0 auto;">
-  <div style="background:var(--night3);border:1px solid rgba(245,158,11,0.08);padding:1.5rem 2rem;margin-bottom:3rem;" class="rev">
+  <div style="background:var(--night3);border:1px solid rgba(184,146,30,0.08);padding:1.5rem 2rem;margin-bottom:3rem;" class="rev">
   <p style="font-size:13px;color:var(--slate);line-height:1.7;margin:0;">
     <strong style="color:var(--amber);">Confidentiality note:</strong> All case studies are anonymised to protect client confidentiality. Industry, scope, approach, and results are accurate — company names and specific identifiers have been removed. Full references available on request to serious enquiries.
   </p>
 </div>
-  <div id="cs1" style="background:var(--night2);border:1px solid rgba(245,158,11,0.08);border-top:3px solid var(--amber);padding:3rem;margin-bottom:1.5rem;" class="rev">
+  <div id="cs1" style="background:var(--night2);border:1px solid rgba(184,146,30,0.08);border-top:3px solid var(--amber);padding:3rem;margin-bottom:1.5rem;" class="rev">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;margin-bottom:2rem;">
     <div>
       <div style="display:flex;align-items:center;gap:10px;margin-bottom:.5rem;">
@@ -326,18 +326,18 @@ footer{background:var(--night2);border-top:1px solid rgba(245,158,11,0.08);}
     </div>
     <div>
       <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:.5rem;">Approach</div>
-      <div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Full P2P process audit across 6 indirect spend categories — mapping 140+ process steps to identify gaps</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">SAP MM + RMS implementation with automated approval workflows, 3-way PO matching, and real-time spend dashboards</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Vendor consolidation: reduced active vendor base from 180+ to 52 preferred suppliers with framework contracts</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">SOPs developed for every category, finance-aligned controls, and Internal Audit-ready compliance framework</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Team capability-building: 8-member procurement team trained on new systems and governance protocols</p></div>
+      <div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Full P2P process audit across 6 indirect spend categories — mapping 140+ process steps to identify gaps</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">SAP MM + RMS implementation with automated approval workflows, 3-way PO matching, and real-time spend dashboards</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Vendor consolidation: reduced active vendor base from 180+ to 52 preferred suppliers with framework contracts</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">SOPs developed for every category, finance-aligned controls, and Internal Audit-ready compliance framework</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Team capability-building: 8-member procurement team trained on new systems and governance protocols</p></div>
     </div>
   </div>
   <div>
     <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem;">Results</div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(245,158,11,0.06);margin-bottom:2rem;"><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">30%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">P2P cycle time reduction</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">100%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Audit readiness achieved</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">₹600Cr+</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Annual savings delivered</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">52</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Preferred vendor consolidation</div></div></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(184,146,30,0.06);margin-bottom:2rem;"><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">30%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">P2P cycle time reduction</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">100%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Audit readiness achieved</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">₹600Cr+</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Annual savings delivered</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">52</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Preferred vendor consolidation</div></div></div>
   </div>
   <div style="background:var(--night3);border-left:3px solid var(--amber);padding:1.25rem 1.75rem;">
     <p style="font-family:'Cormorant Garamond',serif;font-size:17px;font-style:italic;color:var(--text);line-height:1.65;margin-bottom:.5rem;">"The governance framework BK built gave our CFO real-time confidence in every rupee of procurement spend for the first time."</p>
     <div style="font-size:12px;color:var(--slate);">— Finance Head · Consumer Electronics</div>
   </div>
-</div><div id="cs2" style="background:var(--night2);border:1px solid rgba(245,158,11,0.08);border-top:3px solid var(--teal);padding:3rem;margin-bottom:1.5rem;" class="rev">
+</div><div id="cs2" style="background:var(--night2);border:1px solid rgba(184,146,30,0.08);border-top:3px solid var(--teal);padding:3rem;margin-bottom:1.5rem;" class="rev">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;margin-bottom:2rem;">
     <div>
       <div style="display:flex;align-items:center;gap:10px;margin-bottom:.5rem;">
@@ -356,18 +356,18 @@ footer{background:var(--night2);border-top:1px solid rgba(245,158,11,0.08);}
     </div>
     <div>
       <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:.5rem;">Approach</div>
-      <div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Spend cube analysis across all telecom infra categories — identified ₹3.5Bn+ of consolidation opportunity</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Supplier segmentation: 18 vendors mapped to strategic, preferred, and transactional tiers</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">E-auction programme design and execution across 4 major categories with pre-qualified vendor pools</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Rate card standardisation and multi-year framework agreements negotiated with top 6 strategic suppliers</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">SLA framework implemented with vendor scorecard system for quarterly performance governance</p></div>
+      <div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Spend cube analysis across all telecom infra categories — identified ₹3.5Bn+ of consolidation opportunity</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Supplier segmentation: 18 vendors mapped to strategic, preferred, and transactional tiers</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">E-auction programme design and execution across 4 major categories with pre-qualified vendor pools</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Rate card standardisation and multi-year framework agreements negotiated with top 6 strategic suppliers</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">SLA framework implemented with vendor scorecard system for quarterly performance governance</p></div>
     </div>
   </div>
   <div>
     <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem;">Results</div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(245,158,11,0.06);margin-bottom:2rem;"><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">30%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Blended cost reduction</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">7</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Strategic preferred vendors</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">₹420Cr</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Annualised savings</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">4.2×</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">E-auction ROI</div></div></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(184,146,30,0.06);margin-bottom:2rem;"><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">30%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Blended cost reduction</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">7</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Strategic preferred vendors</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">₹420Cr</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Annualised savings</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">4.2×</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">E-auction ROI</div></div></div>
   </div>
   <div style="background:var(--night3);border-left:3px solid var(--teal);padding:1.25rem 1.75rem;">
     <p style="font-family:'Cormorant Garamond',serif;font-size:17px;font-style:italic;color:var(--text);line-height:1.65;margin-bottom:.5rem;">"We recovered more savings in 6 months than in the previous 3 years of traditional procurement management."</p>
     <div style="font-size:12px;color:var(--slate);">— COO · Telecom Infrastructure</div>
   </div>
-</div><div id="cs3" style="background:var(--night2);border:1px solid rgba(245,158,11,0.08);border-top:3px solid var(--violet2);padding:3rem;margin-bottom:1.5rem;" class="rev">
+</div><div id="cs3" style="background:var(--night2);border:1px solid rgba(184,146,30,0.08);border-top:3px solid var(--violet2);padding:3rem;margin-bottom:1.5rem;" class="rev">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;margin-bottom:2rem;">
     <div>
       <div style="display:flex;align-items:center;gap:10px;margin-bottom:.5rem;">
@@ -386,18 +386,18 @@ footer{background:var(--night2);border-top:1px solid rgba(245,158,11,0.08);}
     </div>
     <div>
       <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:.5rem;">Approach</div>
-      <div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Marketing spend categorisation and vendor mapping across agencies, printers, event managers, and media</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Commercial governance framework: mandatory PO system, rate card negotiations with all key agency partners</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">BTL spend audit: identified ₹18Cr of annual leakage through vendor consolidation and rate standardisation</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Budget predictability system: rolling 13-week marketing spend forecast with Finance alignment</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Vendor performance scorecard: quarterly reviews replacing annual renewal negotiations</p></div>
+      <div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Marketing spend categorisation and vendor mapping across agencies, printers, event managers, and media</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Commercial governance framework: mandatory PO system, rate card negotiations with all key agency partners</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">BTL spend audit: identified ₹18Cr of annual leakage through vendor consolidation and rate standardisation</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Budget predictability system: rolling 13-week marketing spend forecast with Finance alignment</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Vendor performance scorecard: quarterly reviews replacing annual renewal negotiations</p></div>
     </div>
   </div>
   <div>
     <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem;">Results</div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(245,158,11,0.06);margin-bottom:2rem;"><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">20%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Annual cost optimisation</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">25%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Budget predictability improvement</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">₹18Cr</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Leakage recovered</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">100%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">PO compliance achieved</div></div></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(184,146,30,0.06);margin-bottom:2rem;"><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">20%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Annual cost optimisation</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">25%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Budget predictability improvement</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">₹18Cr</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Leakage recovered</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">100%</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">PO compliance achieved</div></div></div>
   </div>
   <div style="background:var(--night3);border-left:3px solid var(--violet2);padding:1.25rem 1.75rem;">
     <p style="font-family:'Cormorant Garamond',serif;font-size:17px;font-style:italic;color:var(--text);line-height:1.65;margin-bottom:.5rem;">"For the first time, our marketing budget was a strategic tool rather than a source of finance disputes."</p>
     <div style="font-size:12px;color:var(--slate);">— VP Marketing · Retail Operations</div>
   </div>
-</div><div id="cs4" style="background:var(--night2);border:1px solid rgba(245,158,11,0.08);border-top:3px solid var(--amber);padding:3rem;margin-bottom:1.5rem;" class="rev">
+</div><div id="cs4" style="background:var(--night2);border:1px solid rgba(184,146,30,0.08);border-top:3px solid var(--amber);padding:3rem;margin-bottom:1.5rem;" class="rev">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:1rem;margin-bottom:2rem;">
     <div>
       <div style="display:flex;align-items:center;gap:10px;margin-bottom:.5rem;">
@@ -416,19 +416,19 @@ footer{background:var(--night2);border-top:1px solid rgba(245,158,11,0.08);}
     </div>
     <div>
       <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:.5rem;">Approach</div>
-      <div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Vendor pre-qualification and allocation across fixture manufacturers, VM agencies, and installation contractors</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">PO framework with milestone-based payment terms tied to verified delivery and installation quality</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Real-time tracking system for asset movement and installation status across all national locations</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Commercial accountability SOPs: dispute resolution protocols, quality inspection checklists, escalation hierarchy</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(245,158,11,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Post-launch vendor performance documentation and contract closeout within 14 days</p></div>
+      <div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Vendor pre-qualification and allocation across fixture manufacturers, VM agencies, and installation contractors</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">PO framework with milestone-based payment terms tied to verified delivery and installation quality</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Real-time tracking system for asset movement and installation status across all national locations</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Commercial accountability SOPs: dispute resolution protocols, quality inspection checklists, escalation hierarchy</p></div><div style="display:flex;gap:12px;align-items:flex-start;padding:.75rem 0;border-bottom:1px solid rgba(184,146,30,0.06);"><span style="color:var(--amber);font-weight:700;flex-shrink:0;margin-top:1px;">→</span><p style="font-size:14px;color:var(--slate);line-height:1.7;margin:0;">Post-launch vendor performance documentation and contract closeout within 14 days</p></div>
     </div>
   </div>
   <div>
     <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1rem;">Results</div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(245,158,11,0.06);margin-bottom:2rem;"><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">2,500+</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Stores launched simultaneously</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">1</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Guinness World Record</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">0</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Significant payment disputes</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(245,158,11,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">14 days</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Full commercial closeout</div></div></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(184,146,30,0.06);margin-bottom:2rem;"><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">2,500+</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Stores launched simultaneously</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">1</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Guinness World Record</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">0</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Significant payment disputes</div></div><div style="text-align:center;padding:1.5rem 1rem;background:var(--night3);border:1px solid rgba(184,146,30,0.08);"><div style="font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);color:var(--amber);font-weight:300;line-height:1;">14 days</div><div style="font-size:11px;color:var(--slate);margin-top:6px;letter-spacing:.04em;">Full commercial closeout</div></div></div>
   </div>
   <div style="background:var(--night3);border-left:3px solid var(--amber);padding:1.25rem 1.75rem;">
     <p style="font-family:'Cormorant Garamond',serif;font-size:17px;font-style:italic;color:var(--text);line-height:1.65;margin-bottom:.5rem;">"The commercial governance framework BK built for this launch became the blueprint for all our national rollouts."</p>
     <div style="font-size:12px;color:var(--slate);">— National Retail Head · Consumer Electronics</div>
   </div>
 </div>
-  <div class="rev" style="margin-top:2rem;background:var(--night2);border:1px solid rgba(245,158,11,0.1);padding:3rem;text-align:center;">
+  <div class="rev" style="margin-top:2rem;background:var(--night2);border:1px solid rgba(184,146,30,0.1);padding:3rem;text-align:center;">
     <div class="phero-ey" style="justify-content:center;margin-bottom:.75rem;">Ready to be the next case study?</div>
     <h3 style="font-family:'Cormorant Garamond',serif;font-size:clamp(22px,3vw,34px);color:var(--text);margin-bottom:.75rem;">Let's discuss your procurement challenge</h3>
     <p style="font-size:14px;color:var(--slate);max-width:480px;margin:0 auto 2rem;">Every engagement starts with a free 30-minute discovery call. No commitment required.</p>
@@ -440,7 +440,7 @@ footer{background:var(--night2);border-top:1px solid rgba(245,158,11,0.08);}
   <div class="divider" style="margin:4rem 0;"></div>
   <div class="rev">
     <div style="font-family:'Space Mono',monospace;font-size:9.5px;color:var(--amber);letter-spacing:.18em;text-transform:uppercase;margin-bottom:1.5rem;text-align:center;">Frequently asked</div>
-    <div style="max-width:800px;margin:0 auto;border-top:1px solid rgba(245,158,11,0.08);"><div style="border-bottom:1px solid rgba(245,158,11,0.08);"><div style="display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;cursor:pointer;" onclick="toggleFaq(this)"><div style="font-size:15px;font-weight:500;color:var(--text);padding-right:2rem;">Can you share the actual client names?</div><div style="color:var(--amber);font-size:18px;transition:transform .3s;">+</div></div><div style="font-size:14px;color:var(--slate);line-height:1.75;padding-bottom:1.25rem;display:none;">Client confidentiality is a professional obligation I take seriously. Full references including client names and decision-maker contacts are available to serious consulting enquiries under NDA. Please initiate contact and I will facilitate the appropriate introduction.</div></div><div style="border-bottom:1px solid rgba(245,158,11,0.08);"><div style="display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;cursor:pointer;" onclick="toggleFaq(this)"><div style="font-size:15px;font-weight:500;color:var(--text);padding-right:2rem;">Are these results typical or exceptional?</div><div style="color:var(--amber);font-size:18px;transition:transform .3s;">+</div></div><div style="font-size:14px;color:var(--slate);line-height:1.75;padding-bottom:1.25rem;display:none;">The results reflect consistent delivery across multiple engagements. The range (15–50% cost reduction) reflects different engagement types, spend bases, and maturity levels. A rapid diagnostic call will give you a realistic estimate for your organisation.</div></div><div style="border-bottom:1px solid rgba(245,158,11,0.08);"><div style="display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;cursor:pointer;" onclick="toggleFaq(this)"><div style="font-size:15px;font-weight:500;color:var(--text);padding-right:2rem;">How long does a typical engagement take?</div><div style="color:var(--amber);font-size:18px;transition:transform .3s;">+</div></div><div style="font-size:14px;color:var(--slate);line-height:1.75;padding-bottom:1.25rem;display:none;">Rapid Diagnostic: 2–4 weeks. Category Strategy: 4–8 weeks. P2P Transformation: 3–6 months. GBS Setup: 6–12 months. Every engagement is scoped precisely before a proposal is issued.</div></div><div style="border-bottom:1px solid rgba(245,158,11,0.08);"><div style="display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;cursor:pointer;" onclick="toggleFaq(this)"><div style="font-size:15px;font-weight:500;color:var(--text);padding-right:2rem;">Do you work with mid-size organisations or only large enterprises?</div><div style="color:var(--amber);font-size:18px;transition:transform .3s;">+</div></div><div style="font-size:14px;color:var(--slate);line-height:1.75;padding-bottom:1.25rem;display:none;">Both. The frameworks scale — a ₹50Cr indirect spend can benefit from the same category strategy and governance rigour as a ₹500Cr portfolio. The engagement scope and investment adjusts accordingly.</div></div></div>
+    <div style="max-width:800px;margin:0 auto;border-top:1px solid rgba(184,146,30,0.08);"><div style="border-bottom:1px solid rgba(184,146,30,0.08);"><div style="display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;cursor:pointer;" onclick="toggleFaq(this)"><div style="font-size:15px;font-weight:500;color:var(--text);padding-right:2rem;">Can you share the actual client names?</div><div style="color:var(--amber);font-size:18px;transition:transform .3s;">+</div></div><div style="font-size:14px;color:var(--slate);line-height:1.75;padding-bottom:1.25rem;display:none;">Client confidentiality is a professional obligation I take seriously. Full references including client names and decision-maker contacts are available to serious consulting enquiries under NDA. Please initiate contact and I will facilitate the appropriate introduction.</div></div><div style="border-bottom:1px solid rgba(184,146,30,0.08);"><div style="display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;cursor:pointer;" onclick="toggleFaq(this)"><div style="font-size:15px;font-weight:500;color:var(--text);padding-right:2rem;">Are these results typical or exceptional?</div><div style="color:var(--amber);font-size:18px;transition:transform .3s;">+</div></div><div style="font-size:14px;color:var(--slate);line-height:1.75;padding-bottom:1.25rem;display:none;">The results reflect consistent delivery across multiple engagements. The range (15–50% cost reduction) reflects different engagement types, spend bases, and maturity levels. A rapid diagnostic call will give you a realistic estimate for your organisation.</div></div><div style="border-bottom:1px solid rgba(184,146,30,0.08);"><div style="display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;cursor:pointer;" onclick="toggleFaq(this)"><div style="font-size:15px;font-weight:500;color:var(--text);padding-right:2rem;">How long does a typical engagement take?</div><div style="color:var(--amber);font-size:18px;transition:transform .3s;">+</div></div><div style="font-size:14px;color:var(--slate);line-height:1.75;padding-bottom:1.25rem;display:none;">Rapid Diagnostic: 2–4 weeks. Category Strategy: 4–8 weeks. P2P Transformation: 3–6 months. GBS Setup: 6–12 months. Every engagement is scoped precisely before a proposal is issued.</div></div><div style="border-bottom:1px solid rgba(184,146,30,0.08);"><div style="display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;cursor:pointer;" onclick="toggleFaq(this)"><div style="font-size:15px;font-weight:500;color:var(--text);padding-right:2rem;">Do you work with mid-size organisations or only large enterprises?</div><div style="color:var(--amber);font-size:18px;transition:transform .3s;">+</div></div><div style="font-size:14px;color:var(--slate);line-height:1.75;padding-bottom:1.25rem;display:none;">Both. The frameworks scale — a ₹50Cr indirect spend can benefit from the same category strategy and governance rigour as a ₹500Cr portfolio. The engagement scope and investment adjusts accordingly.</div></div></div>
   </div>
 </div></section>
 <script>
@@ -551,8 +551,8 @@ window.addEventListener('scroll',function(){
 <button id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" 
   title="Back to top"
   style="position:fixed;bottom:10.5rem;right:2.1rem;z-index:498;width:40px;height:40px;
-  background:var(--night2,#0a1124);border:1px solid rgba(245,158,11,0.3);
-  color:#f59e0b;font-size:18px;cursor:pointer;display:none;
+  background:var(--night2,#F0EDE7);border:1px solid rgba(184,146,30,0.3);
+  color:#B8921E;font-size:18px;cursor:pointer;display:none;
   align-items:center;justify-content:center;transition:all .25s;">↑</button>
 <script>
 window.addEventListener('scroll',function(){
@@ -562,12 +562,12 @@ window.addEventListener('scroll',function(){
 </script>
 
 <div id="stickyCta" style="position:fixed;bottom:0;left:0;right:0;z-index:496;
-  background:rgba(6,11,24,0.97);border-top:1px solid rgba(245,158,11,0.2);
+  background:rgba(250,248,244,0.97);border-top:1px solid rgba(184,146,30,0.2);
   backdrop-filter:blur(20px);padding:.75rem 2rem;
   display:none;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
   <div>
-    <div style="font-family:'Space Mono',monospace;font-size:9px;color:#f59e0b;letter-spacing:.18em;text-transform:uppercase;">Ready to transform your procurement?</div>
-    <div style="font-size:13px;color:rgba(248,244,239,0.5);margin-top:2px;">BK Satpathy · Operations & Transformation Leader · Bengaluru, India</div>
+    <div style="font-family:'Space Mono',monospace;font-size:9px;color:#B8921E;letter-spacing:.18em;text-transform:uppercase;">Ready to transform your procurement?</div>
+    <div style="font-size:13px;color:rgba(26,22,20,0.5);margin-top:2px;">BK Satpathy · Operations & Transformation Leader · Bengaluru, India</div>
   </div>
   <div style="display:flex;gap:8px;align-items:center;">
     <a href="https://wa.me/919818293848?text=Hi%20BK%2C%20I%20found%20your%20website%20and%20would%20like%20to%20connect%20%E2%80%94%20I%27m%20interested%20in%20your%20expertise%20in%20sourcing%2C%20vendor%20management%2C%20retail%20execution%2C%20budgeting%2C%20or%20procurement%20transformation." target="_blank"
@@ -576,11 +576,11 @@ window.addEventListener('scroll',function(){
        WhatsApp
     </a>
     <a href="../contact/" 
-       style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:8px 18px;background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#060b18;">
+       style="font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:8px 18px;background:linear-gradient(135deg,#B8921E,#C9A030);color:#FAF8F4;">
        Let's Connect →
     </a>
     <button onclick="document.getElementById('stickyCta').style.display='none'"
-       style="background:transparent;border:none;color:rgba(248,244,239,0.3);font-size:18px;cursor:pointer;padding:0 4px;">×</button>
+       style="background:transparent;border:none;color:rgba(26,22,20,0.3);font-size:18px;cursor:pointer;padding:0 4px;">×</button>
   </div>
 </div>
 <script>
@@ -596,20 +596,20 @@ window.addEventListener('scroll',function(){
 </script>
 
 <div id="cookieBanner" style="position:fixed;bottom:0;left:0;right:0;z-index:9999;
-  background:rgba(10,17,36,0.98);border-top:1px solid rgba(245,158,11,0.2);
+  background:rgba(240,237,231,0.98);border-top:1px solid rgba(184,146,30,0.2);
   backdrop-filter:blur(20px);padding:1.25rem 2rem;
   display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;">
-  <p style="font-size:13px;color:rgba(248,244,239,0.55);max-width:600px;margin:0;">
+  <p style="font-size:13px;color:rgba(26,22,20,0.55);max-width:600px;margin:0;">
     This site uses Google Analytics and Microsoft Clarity to understand visitor behaviour and improve your experience. No personal data is sold.
-    <a href="https://policies.google.com/privacy" target="_blank" style="color:#f59e0b;">Privacy Policy</a>
+    <a href="https://policies.google.com/privacy" target="_blank" style="color:#B8921E;">Privacy Policy</a>
   </p>
   <div style="display:flex;gap:8px;">
     <button onclick="acceptCookies()" 
-      style="font-family:'Inter',sans-serif;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:8px 20px;background:linear-gradient(135deg,#f59e0b,#fbbf24);color:#060b18;border:none;cursor:pointer;">
+      style="font-family:'Inter',sans-serif;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:8px 20px;background:linear-gradient(135deg,#B8921E,#C9A030);color:#FAF8F4;border:none;cursor:pointer;">
       Accept
     </button>
     <button onclick="declineCookies()"
-      style="font-family:'Inter',sans-serif;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:8px 16px;background:transparent;color:rgba(248,244,239,0.4);border:1px solid rgba(245,158,11,0.2);cursor:pointer;">
+      style="font-family:'Inter',sans-serif;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:8px 16px;background:transparent;color:rgba(26,22,20,0.4);border:1px solid rgba(184,146,30,0.2);cursor:pointer;">
       Decline
     </button>
   </div>
@@ -622,11 +622,11 @@ function declineCookies(){localStorage.setItem('bks_cookie','declined');document
 
 <button id="themeToggle" onclick="toggleTheme()" title="Toggle light/dark mode"
   style="position:fixed;top:calc(68px + 26px + 12px);right:1rem;z-index:996;
-  width:36px;height:36px;background:rgba(10,17,36,0.9);border:1px solid rgba(245,158,11,0.25);
-  color:#f59e0b;font-size:16px;cursor:pointer;backdrop-filter:blur(10px);
+  width:36px;height:36px;background:rgba(240,237,231,0.9);border:1px solid rgba(184,146,30,0.25);
+  color:#B8921E;font-size:16px;cursor:pointer;backdrop-filter:blur(10px);
   display:flex;align-items:center;justify-content:center;transition:all .25s;"
-  onmouseover="this.style.background='rgba(245,158,11,0.1)'"
-  onmouseout="this.style.background='rgba(10,17,36,0.9)'">🌙</button>
+  onmouseover="this.style.background='rgba(184,146,30,0.1)'"
+  onmouseout="this.style.background='rgba(240,237,231,0.9)'">🌙</button>
 
 <style id="light-theme" disabled>
 body{background:#f8f5f0!important;color:#16120e!important;}
